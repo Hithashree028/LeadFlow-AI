@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "policy": {
+    "simulated_delivery": true,
+    "no_fabricated_slots": true,
+    "no_fabricated_pricing": true,
+    "max_automated_messages_per_lead": 3
+  },
+  "templates": {
+    "consultation_invite": {
+      "subject": "[SIMULATED] Next Steps on Your {{service_required}} Inquiry — Prewise Digital",
+      "body": "Hi {{customer_name}},\n\nThank you for reaching out regarding {{service_required}}{{company_clause}}. Based on your confirmed requirements and timeline ({{timeline_label}}), we would love to schedule a discovery consultation with our solution engineering team.\n\nPlease reply with your preferred time window for a Google Meet or Microsoft Teams session (a coordinator will confirm availability; no live calendar slot is reserved yet):\n[Simulated Consultation Scheduling Workflow — {{meeting_platform}}]\n\nBest regards,\nLeadFlow AI Assistant | Prewise Digital",
+      "meeting_workflow": {
+        "simulated": true,
+        "platforms": ["Google Meet", "Microsoft Teams"],
+        "status": "simulated_invitation_logged_pending_coordinator",
+        "note": "Simulated workflow only — no real external email or live calendar booking was created."
+      }
+    },
+    "warm_followup": {
+      "subject": "[SIMULATED] Information & Approach for Your {{service_required}} Exploration",
+      "body": "Hi {{customer_name}},\n\nThank you for contacting Prewise Digital while exploring {{service_required}}{{company_clause}}. We have prepared an educational overview covering architecture options, integration patterns, and typical implementation phases tailored to your context.\n\nWhenever you are ready to compare options in more detail, feel free to share:\n{{questions_block}}\n\nNo pressure on scheduling — reply anytime with questions.\n\nBest regards,\nLeadFlow AI Assistant | Prewise Digital"
+    },
+    "clarification_question": {
+      "subject": "[SIMULATED] Quick Question About Your Inquiry — Prewise Digital",
+      "body": "Hi {{customer_name}},\n\nThanks for getting in touch with Prewise Digital! To route your request to the right specialist, could you quickly clarify:\n{{questions_block}}\n\nWe appreciate your time.\n\nBest regards,\nLeadFlow AI Assistant | Prewise Digital"
+    },
+    "cold_nurture": {
+      "subject": "[SIMULATED] Resources for Your Future {{service_required}} Plans",
+      "body": "Hi {{customer_name}},\n\nThank you for connecting with Prewise Digital. We have noted your interest{{service_clause}} and parked your inquiry in our low-touch updates list. Whenever you have an active timeline or scope in mind, feel free to reply and we will be glad to assist.\n\nBest regards,\nPrewise Digital"
+    }
+  }
+}
