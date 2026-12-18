@@ -1,4 +1,4 @@
-"""Application configuration loaded from environment variables."""
+﻿"""Application configuration loaded from environment variables."""
 
 from functools import lru_cache
 from pathlib import Path
@@ -10,7 +10,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 APP_DIR = Path(__file__).resolve().parent
 BACKEND_DIR = APP_DIR.parent
 REPO_ROOT = BACKEND_DIR.parent
-PROMPTS_DIR = REPO_ROOT / "prompts"
+PROMPTS_DIR = BACKEND_DIR / "prompts"
 EVALUATION_DIR = REPO_ROOT / "evaluation"
 DEFAULT_DATA_DIR = BACKEND_DIR / "data"
 DEFAULT_DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -62,3 +62,5 @@ class Settings(BaseSettings):
 def get_settings() -> Settings:
     """Return cached settings instance."""
     return Settings()
+
+

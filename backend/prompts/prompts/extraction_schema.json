@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LeadQualificationExtraction",
+  "version": "2.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "customer_name",
+    "email",
+    "phone",
+    "company_name",
+    "location",
+    "source",
+    "service_required",
+    "business_problem",
+    "budget",
+    "budget_currency",
+    "budget_readiness_status",
+    "timeline",
+    "decision_maker_status",
+    "contact_preference",
+    "customer_intent",
+    "purchase_readiness_confirmed",
+    "supporting_evidence",
+    "missing_information",
+    "clarifying_questions",
+    "sensitive_case_indicators",
+    "opt_out_indicators"
+  ],
+  "properties": {
+    "customer_name": { "type": ["string", "null"] },
+    "email": { "type": ["string", "null"] },
+    "phone": { "type": ["string", "null"] },
+    "company_name": { "type": ["string", "null"] },
+    "location": { "type": ["string", "null"] },
+    "source": { "type": "string", "enum": ["instagram", "website"] },
+    "service_required": { "type": ["string", "null"] },
+    "business_problem": { "type": ["string", "null"] },
+    "budget": { "type": ["number", "null"] },
+    "budget_currency": { "type": ["string", "null"] },
+    "budget_readiness_status": {
+      "type": "string",
+      "enum": ["approved", "stated_unconfirmed", "limited_or_unconfirmed", "not_specified"]
+    },
+    "timeline": { "type": ["string", "null"] },
+    "decision_maker_status": {
+      "type": "string",
+      "enum": ["decision_maker", "influencer", "researcher", "unknown"]
+    },
+    "contact_preference": {
+      "type": ["string", "null"],
+      "enum": ["email", "phone", "whatsapp", "instagram_dm", "meeting", null]
+    },
+    "customer_intent": {
+      "type": "string",
+      "enum": [
+        "purchase_ready",
+        "researching",
+        "exploratory",
+        "comparing_providers",
+        "information_seeking",
+        "requesting_quote",
+        "requesting_consultation",
+        "evaluating",
+        "support_or_complaint",
+        "complaint",
+        "legal_threat",
+        "human_request",
+        "opt_out",
+        "spam_or_irrelevant",
+        "unknown"
+      ]
+    },
+    "purchase_readiness_confirmed": { "type": "boolean" },
+    "supporting_evidence": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "missing_information": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "clarifying_questions": {
+      "type": "array",
+      "maxItems": 2,
+      "items": { "type": "string" }
+    },
+    "sensitive_case_indicators": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "opt_out_indicators": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}
