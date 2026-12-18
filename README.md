@@ -186,3 +186,12 @@ This codebase, test suite, evaluation harness, and documentation were authored w
 ## Demo Instructions
 
 See [`docs/demo_script.md`](docs/demo_script.md) for the 3–5 minute product demonstration walkthrough and [`docs/walkthrough_guide.md`](docs/walkthrough_guide.md) for the 30-minute technical interview guide.
+
+
+## 🎥 Project Demo
+
+Watch the complete LeadFlow AI demonstration:
+
+[**Click here to watch the demo video**](https://drive.google.com/file/d/1GjhteJ5jYwmNTAu0zr-cd6DN95HLfBgm/view?usp=drive_link)
+
+The demo showcases lead capture, AI-powered qualification, Hot/Warm/Cold classification, human handover, automated follow-ups, and the evaluation dashboard.
